@@ -17,6 +17,7 @@
   <nav class="nav">
     <div class="wrap">
       <a href="#top" class="brand"><img class="logo" src="images/logo.png" alt=""><span>Claudia Fava</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
       <ul class="links">
         <li><a href="#about">About Me</a></li>
         <li><a href="#research">Research</a></li>
@@ -477,6 +478,16 @@
       items.slice(N).forEach(li => li.hidden = true); btn.hidden = false;
       btn.addEventListener('click', () => { items.forEach(li => li.hidden = false); btn.hidden = true; });
     }
+  }
+  </script>
+  <script>
+  /* Phone menu: the button opens and closes the links panel */
+  {
+    const nav = document.querySelector('.nav'), btn = document.querySelector('.nav-toggle');
+    const set = open => { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
+    btn.addEventListener('click', () => set(!nav.classList.contains('open')));
+    nav.querySelectorAll('.links a, .nav-cta').forEach(a => a.addEventListener('click', () => set(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
   }
   </script>
 </body>
