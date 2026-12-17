@@ -1387,3 +1387,24 @@ form.contact textarea { padding: 16px 18px; min-height: 220px; }
 .about-figure .about-photo { width: 100%; } .about-figure .about-photo img { width: 100%; box-shadow: none; border-radius: 0; } .about-photo { box-shadow: 0 20px 44px rgba(20,10,13,0.18); }
 .about-figure .about-photo { max-width: none; }
 
+
+/* ---------- Phone menu ---------- */
+.nav-toggle { display: none; }
+@media (max-width: 860px) {
+  .nav .wrap { flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .nav-toggle {
+    display: flex; flex-direction: column; justify-content: center; gap: 7px;
+    width: 46px; height: 46px; margin-left: auto; padding: 0 11px;
+    background: rgba(20,10,13,0.35); border: 1px solid rgba(247,239,230,0.35); border-radius: 50%; cursor: pointer;
+  }
+  .nav-toggle span { display: block; height: 1.5px; background: var(--linen); transition: transform .3s ease; }
+  .nav.open .nav-toggle span:first-child { transform: translateY(4.25px) rotate(45deg); }
+  .nav.open .nav-toggle span:last-child { transform: translateY(-4.25px) rotate(-45deg); }
+  .nav .links, .nav .nav-right { display: none; }
+  .nav.open { background: rgba(20,10,13,0.96); backdrop-filter: blur(10px); padding-bottom: 26px; }
+  .nav.open .wrap { flex-wrap: wrap; }
+  .nav.open .links { display: flex; flex-direction: column; gap: 4px; width: 100%; order: 3; margin-top: 18px; }
+  .nav.open .links a { display: block; padding: 10px 0; font-size: 1.35rem; font-family: var(--display); border-bottom: 0; }
+  .nav.open .nav-right { display: flex; flex-wrap: wrap; gap: 12px; width: 100%; order: 4; margin: 14px 0 0; }
+  .nav.open .nav-cta { margin-left: 0; width: 100%; text-align: center; margin-top: 8px; }
+}
