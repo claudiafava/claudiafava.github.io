@@ -1408,3 +1408,5 @@ form.contact textarea { padding: 16px 18px; min-height: 220px; }
   .nav.open .nav-right { display: flex; flex-wrap: wrap; gap: 12px; width: 100%; order: 4; margin: 14px 0 0; }
   .nav.open .nav-cta { margin-left: 0; width: 100%; text-align: center; margin-top: 8px; }
 }
+/* phones: less space under the compact header */
+@media (max-width: 860px) { .home-hero .hero-grid:not(:has(.hero-photo)) .hero-text, .home-hero .hero-text { padding-top: 140px; } }
