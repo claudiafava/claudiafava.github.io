@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claudia Fava | Astrochemist & Science Communicator</title>
+  <meta name="claude:search" content="A personal academic website for an astrochemist and science communicator, with About Me, Research, Media and Contact pages. It has a dark star-field hero, photo cards, a news timeline and a contact form. Similar to a researcher portfolio or academic homepage.">
+  <meta name="description" content="Claudia Fava is an astrochemist at Macquarie University studying the chemistry of evolved stars with spectroscopy and JWST.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="top">
+
+  <nav class="nav">
+    <div class="wrap">
+      <a href="#top" class="brand"><img class="logo" src="images/logo.png" alt=""><span>Claudia Fava</span></a>
+      <ul class="links">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#outreach">Outreach</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a class="soc" href="https://www.instagram.com/cosmicclauds/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></a>
+        <a class="soc" href="https://www.linkedin.com/in/claudia-fava/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="3.2" height="11" fill="currentColor"/><circle cx="5.6" cy="5.4" r="1.9" fill="currentColor"/><path d="M10 9h3v1.6c.6-1 1.8-1.9 3.6-1.9 3 0 3.6 2 3.6 4.5V20h-3.2v-6c0-1.4-.1-2.9-1.9-2.9s-2.1 1.3-2.1 2.8V20H10z" fill="currentColor"/></svg></a>
+        <a class="soc" href="https://bsky.app/profile/cosmicclaudia.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg></a>
+        <a class="soc" href="https://orcid.org/0009-0008-8289-6125" target="_blank" rel="noopener" aria-label="ORCID"><span>iD</span></a>
+        <a class="btn btn-primary nav-cta" href="#contact">Let's connect &rarr;</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero home-hero">
+    <!-- Floating molecules (decorative): acetylene, benzene, water, CO, methane, HCN -->
+    <div class="spec-card" id="spec-card" hidden>
+      <div class="spec-head"><strong></strong><span></span></div>
+      <svg class="spec-plot" viewBox="0 0 300 172" aria-hidden="true"></svg>
+      <div class="spec-key"><span class="k-ab">Absorption</span></div>
+      <p class="spec-note"></p>
+      <p class="spec-tag"></p>
+    </div>
+    <div class="molecules" aria-hidden="true">
+      <svg data-mol="acetylene" class="mol m1" viewBox="0 0 200 40" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="20" y1="20" x2="70" y2="20"/><line x1="130" y1="20" x2="180" y2="20"/><line x1="70" y1="12" x2="130" y2="12"/><line x1="70" y1="20" x2="130" y2="20"/><line x1="70" y1="28" x2="130" y2="28"/><circle cx="20" cy="20" r="7" fill="currentColor"/><circle cx="70" cy="20" r="12" fill="currentColor"/><circle cx="130" cy="20" r="12" fill="currentColor"/><circle cx="180" cy="20" r="7" fill="currentColor"/></g></svg>
+      <svg data-mol="benzene" class="mol m2" viewBox="0 0 140 140" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="70" y1="30" x2="105" y2="50"/><line x1="105" y1="50" x2="105" y2="90"/><line x1="105" y1="90" x2="70" y2="110"/><line x1="70" y1="110" x2="35" y2="90"/><line x1="35" y1="90" x2="35" y2="50"/><line x1="35" y1="50" x2="70" y2="30"/><line x1="70" y1="40" x2="97" y2="55"/><line x1="97" y1="85" x2="70" y2="100"/><line x1="43" y1="85" x2="43" y2="55"/><circle cx="70" cy="30" r="8" fill="currentColor"/><circle cx="105" cy="50" r="8" fill="currentColor"/><circle cx="105" cy="90" r="8" fill="currentColor"/><circle cx="70" cy="110" r="8" fill="currentColor"/><circle cx="35" cy="90" r="8" fill="currentColor"/><circle cx="35" cy="50" r="8" fill="currentColor"/><line x1="70" y1="30" x2="70" y2="8"/><circle cx="70" cy="8" r="5" fill="currentColor"/><line x1="105" y1="50" x2="125" y2="38"/><circle cx="125" cy="38" r="5" fill="currentColor"/><line x1="105" y1="90" x2="125" y2="102"/><circle cx="125" cy="102" r="5" fill="currentColor"/><line x1="70" y1="110" x2="70" y2="132"/><circle cx="70" cy="132" r="5" fill="currentColor"/><line x1="35" y1="90" x2="15" y2="102"/><circle cx="15" cy="102" r="5" fill="currentColor"/><line x1="35" y1="50" x2="15" y2="38"/><circle cx="15" cy="38" r="5" fill="currentColor"/></g></svg>
+      <svg data-mol="water" class="mol m3" viewBox="0 0 120 90" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="60" y1="30" x2="22" y2="72"/><line x1="60" y1="30" x2="98" y2="72"/><circle cx="60" cy="30" r="14" fill="currentColor"/><circle cx="22" cy="72" r="8" fill="currentColor"/><circle cx="98" cy="72" r="8" fill="currentColor"/></g></svg>
+      <svg data-mol="co" class="mol m4" viewBox="0 0 110 40" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="25" y1="14" x2="85" y2="14"/><line x1="25" y1="26" x2="85" y2="26"/><circle cx="25" cy="20" r="12" fill="currentColor"/><circle cx="85" cy="20" r="13" fill="currentColor"/></g></svg>
+      <svg data-mol="methane" class="mol m5" viewBox="0 0 120 120" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="60" y1="60" x2="60" y2="15"/><line x1="60" y1="60" x2="100" y2="85"/><line x1="60" y1="60" x2="20" y2="85"/><line x1="60" y1="60" x2="82" y2="40"/><circle cx="60" cy="60" r="13" fill="currentColor"/><circle cx="60" cy="15" r="7" fill="currentColor"/><circle cx="100" cy="85" r="7" fill="currentColor"/><circle cx="20" cy="85" r="7" fill="currentColor"/><circle cx="82" cy="40" r="6" fill="currentColor"/></g></svg>
+      <svg data-mol="hcn" class="mol m6" viewBox="0 0 170 40" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="20" y1="20" x2="70" y2="20"/><line x1="70" y1="12" x2="130" y2="12"/><line x1="70" y1="20" x2="130" y2="20"/><line x1="70" y1="28" x2="130" y2="28"/><circle cx="20" cy="20" r="7" fill="currentColor"/><circle cx="70" cy="20" r="12" fill="currentColor"/><circle cx="130" cy="20" r="12" fill="currentColor"/></g></svg>
+      <svg data-mol="pah" class="mol m7" viewBox="0 0 123 158" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="23.4" y1="68.0" x2="23.4" y2="90.0"/><line x1="80.6" y1="101.0" x2="99.7" y2="90.0"/><line x1="99.7" y1="68.0" x2="99.7" y2="90.0"/><line x1="61.6" y1="134.0" x2="80.6" y2="123.0"/><line x1="80.6" y1="35.0" x2="80.6" y2="57.0"/><line x1="61.6" y1="90.0" x2="80.6" y2="101.0"/><line x1="61.6" y1="68.0" x2="61.6" y2="90.0"/><line x1="23.4" y1="68.0" x2="42.5" y2="57.0"/><line x1="42.5" y1="35.0" x2="42.5" y2="57.0"/><line x1="42.5" y1="101.0" x2="42.5" y2="123.0"/><line x1="61.6" y1="68.0" x2="80.6" y2="57.0"/><line x1="42.5" y1="57.0" x2="61.6" y2="68.0"/><line x1="80.6" y1="101.0" x2="80.6" y2="123.0"/><line x1="61.6" y1="24.0" x2="80.6" y2="35.0"/><line x1="42.5" y1="123.0" x2="61.6" y2="134.0"/><line x1="42.5" y1="35.0" x2="61.6" y2="24.0"/><line x1="23.4" y1="90.0" x2="42.5" y2="101.0"/><line x1="80.6" y1="57.0" x2="99.7" y2="68.0"/><line x1="42.5" y1="101.0" x2="61.6" y2="90.0"/><line x1="23.4" y1="68.0" x2="8.0" y2="63.6"/><circle cx="8.0" cy="63.6" r="4" fill="currentColor"/><line x1="23.4" y1="90.0" x2="8.0" y2="94.4"/><circle cx="8.0" cy="94.4" r="4" fill="currentColor"/><line x1="99.7" y1="90.0" x2="115.0" y2="94.4"/><circle cx="115.0" cy="94.4" r="4" fill="currentColor"/><line x1="99.7" y1="68.0" x2="115.0" y2="63.6"/><circle cx="115.0" cy="63.6" r="4" fill="currentColor"/><line x1="61.6" y1="134.0" x2="61.6" y2="150.0"/><circle cx="61.6" cy="150.0" r="4" fill="currentColor"/><line x1="80.6" y1="123.0" x2="86.9" y2="137.7"/><circle cx="86.9" cy="137.7" r="4" fill="currentColor"/><line x1="80.6" y1="35.0" x2="86.9" y2="20.3"/><circle cx="86.9" cy="20.3" r="4" fill="currentColor"/><line x1="42.5" y1="35.0" x2="36.1" y2="20.3"/><circle cx="36.1" cy="20.3" r="4" fill="currentColor"/><line x1="42.5" y1="123.0" x2="36.1" y2="137.7"/><circle cx="36.1" cy="137.7" r="4" fill="currentColor"/><line x1="61.6" y1="24.0" x2="61.6" y2="8.0"/><circle cx="61.6" cy="8.0" r="4" fill="currentColor"/><circle cx="23.4" cy="68.0" r="6" fill="currentColor"/><circle cx="23.4" cy="90.0" r="6" fill="currentColor"/><circle cx="80.6" cy="101.0" r="6" fill="currentColor"/><circle cx="99.7" cy="90.0" r="6" fill="currentColor"/><circle cx="99.7" cy="68.0" r="6" fill="currentColor"/><circle cx="61.6" cy="134.0" r="6" fill="currentColor"/><circle cx="80.6" cy="123.0" r="6" fill="currentColor"/><circle cx="80.6" cy="35.0" r="6" fill="currentColor"/><circle cx="80.6" cy="57.0" r="6" fill="currentColor"/><circle cx="61.6" cy="90.0" r="6" fill="currentColor"/><circle cx="61.6" cy="68.0" r="6" fill="currentColor"/><circle cx="42.5" cy="57.0" r="6" fill="currentColor"/><circle cx="42.5" cy="35.0" r="6" fill="currentColor"/><circle cx="42.5" cy="101.0" r="6" fill="currentColor"/><circle cx="42.5" cy="123.0" r="6" fill="currentColor"/><circle cx="61.6" cy="24.0" r="6" fill="currentColor"/></g></svg>
+      <svg data-mol="co" class="mol m8" viewBox="0 0 110 40" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="25" y1="14" x2="85" y2="14"/><line x1="25" y1="26" x2="85" y2="26"/><circle cx="25" cy="20" r="12" fill="currentColor"/><circle cx="85" cy="20" r="13" fill="currentColor"/></g></svg>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="greet">Welcome to my corner of the cosmos.</p>
+        <h1>I'm an astrochemist studying the <em>fingerprints</em> of stars.</h1>
+        <p class="lead">My name is Claudia, and I'm a graduate researcher at Macquarie University in Sydney, Australia. I research the chemical laboratories around really old, dying stars. I also love bringing these cosmic labs down to Earth, from the classroom to social media and even the bar.</p>
+        <a href="#research" class="btn btn-primary">Explore my research &rarr;</a>
+      </div>
+      <!-- Photo rows: each row drifts slowly left to right in a loop.
+           To change a photo, replace the file; to add one, copy an <img> line into a row.
+           The text shown when a photo is clicked is in its data-caption="..." -->
+      <!-- HEADER PHOTO (on hold). To add one back, put your photo in images/ and uncomment:
+      <figure class="hero-photo">
+        <img src="images/YOUR-PHOTO.jpg" alt="Claudia Fava">
+      </figure>
+      -->
+    </div>
+  </header>
+
+  <!-- ABOUT ME -->
+  <section id="about">
+    <div class="wrap"><h2 class="section-title about-title">About me</h2></div>
+    <div class="wrap two-col about-grid">
+      <div>
+        <figure class="about-figure">
+          <div class="about-photo" tabindex="0">
+            <img src="images/about-burgundy.jpg" data-caption="Poster session explaining my research." alt="Claudia explaining her research poster, Secrets in Stardust">
+            <figcaption>Poster session explaining my research.</figcaption>
+          </div>
+        </figure>
+      </div>
+      <div class="prose">
+        <p>I've always been fascinated by science. Some of my earliest memories are of doing experiments in the kitchen and looking at the live bacteria in yoghurt under a microscope (yep, the ABC cultures!). But it was Australia's dark night skies that really captured my imagination, and by the age of eight I was telling everyone I'd be an astrophysicist. By the end of primary school, I'd even picked Macquarie University as the place I wanted to study.</p>
+          <p>And, funnily enough, that's exactly where I ended up. I studied astronomy and astrophysics, and decided to pick up chemistry along the way. I soon fell in love with both, drawn to the hands-on nature of chemistry and the open questions of astronomy, so discovering astrochemistry, where the two meet, felt like the perfect fit. That's what led me to graduate research, studying how stars like our Sun return atoms, molecules and dust to the universe at the end of their lives. I've just submitted my Master of Research thesis, and in 2027 I'll start my PhD, exploring these stars further with the James Webb Space Telescope.</p>
+          <p>Just as much as doing the science, I love sharing it, whether that's teaching, posting on social media or giving talks everywhere from schools and bars to conferences around the world. For me, it's a way of giving back to the community that first nurtured my love of science.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research" class="alt research-ed">
+    <div class="wrap">
+      <h2 class="section-title">Research</h2>
+      <p class="r-lead">I've recently submitted my Master of Research thesis at Macquarie University. It follows Sun-like stars at the end of their lives, from the chemistry on their surfaces to the molecules and dust that surround them.</p>
+
+      <details class="r-block" open>
+        <summary class="r-label"><span class="r-num">01</span><span class="r-name">Thesis</span><span class="r-toggle" aria-hidden="true"></span></summary>
+        <div class="r-body">
+          <h3 class="r-thesis">Decoding the Chemical <em>Legacy</em> of Evolved Stars: From Photospheres to Circumstellar Environments</h3>
+          <p class="r-small">Master of Research · Macquarie University · 2026 · Supervised by A/Prof Devika Kamath</p>
+        </div>
+      </details>
+
+      <details class="r-block">
+        <summary class="r-label"><span class="r-num">02</span><span class="r-name">Publications</span><span class="r-count">2 papers</span><span class="r-toggle" aria-hidden="true"></span></summary>
+        <div class="r-body">
+          <ol class="r-pubs">
+            <li>
+              <span class="r-when">In prep.</span>
+              <p class="r-ptitle">A nitrogen-confirmed failed third dredge-up and an ambiguous evolutionary history for the post-AGB star J005252 in the SMC</p>
+              <p class="r-small"><strong>Fava, C.</strong>, Kamath, D., Mohorian, M., et al. · <em>Publications of the Astronomical Society of Australia</em> · <span class="r-flag">first author</span></p>
+            </li>
+            <li>
+              <span class="r-when">2025</span>
+              <a class="r-ptitle" href="https://doi.org/10.1093/mnras/staf375" target="_blank" rel="noopener">Tracing chemical depletion in evolved binaries hosting second-generation transition discs ↗</a>
+              <p class="r-small">Mohorian, M., Kamath, D., Menon, M., Amarsi, A. M., Van Winckel, H., <strong>Fava, C.</strong>, Andrych, K. · <em>MNRAS</em>, 538(3), 1339–1366 · <span class="r-flag">open access</span></p>
+            </li>
+          </ol>
+          <a class="r-more" href="https://researchers.mq.edu.au/en/persons/claudia-fava/publications/" target="_blank" rel="noopener">Full list on my Macquarie profile →</a>
+        </div>
+      </details>
+
+      <details class="r-block">
+        <summary class="r-label"><span class="r-num">03</span><span class="r-name">Talks</span><span class="r-count">11 talks</span><span class="r-toggle" aria-hidden="true"></span></summary>
+        <div class="r-body r-talks">
+          <div>
+            <h4>Research talks</h4>
+            <ul>
+            <li>
+              <span class="t-event">Stars and Planets in Hobart</span>
+              <span class="t-meta">2026 · Contributed talk · University of Tasmania</span>
+            </li>
+            <li>
+              <span class="t-event">CASTIC, Xi’an</span>
+              <span class="t-meta">2026 · Invited research presentation at the China Adolescents Science and Technology Innovation Contest</span>
+              <span class="t-prize">★ UNISOC Innovation Award</span>
+            </li>
+            <li>
+              <span class="t-event">MAPS Higher Degree Research Festival</span>
+              <span class="t-meta">2026 · Research talk · Macquarie University</span>
+              <span class="t-prize">★ Best Speaker Prize</span>
+            </li>
+            <li>
+              <span class="t-event">AIP NSW Physics Research Poster Presentation</span>
+              <span class="t-meta">2026 · Poster · Macquarie University</span>
+              <span class="t-prize">★ Poster Prize</span>
+            </li>
+            </ul>
+          </div>
+          <div>
+            <h4>Public talks</h4>
+            <ul>
+            <li>
+              <span class="t-event">Astronomy on Tap Sydney</span>
+              <span class="t-meta">2026 · Molecules in space and my JWST research</span>
+            </li>
+            <li>
+              <span class="t-event">Macquarie University Open Day</span>
+              <span class="t-meta">2026 · Pathways from school science to a science career</span>
+            </li>
+            <li>
+              <span class="t-event">Macquarie University Astronomy Open Night</span>
+              <span class="t-meta">2023–26 · <em>A Universe of Possibilities: STEM at Macquarie</em> and <em>So You Like Science, What Now?</em></span>
+            </li>
+            <li>
+              <span class="t-event">School talks and astronomy nights</span>
+              <span class="t-meta">2024–26 · Including a careers talk for Year 10 students at Marist Catholic College</span>
+            </li>
+            <li>
+              <span class="t-event">Macquarie University Graduation</span>
+              <span class="t-meta">2025 · Graduate address for the Faculty of Science and Engineering</span>
+            </li>
+            <li>
+              <span class="t-event">Macquarie Experience Day</span>
+              <span class="t-meta">2024–25 · With A/Prof Ángel R. López-Sánchez</span>
+            </li>
+            <li>
+              <span class="t-event">International Women’s Day</span>
+              <span class="t-meta">2024 · On being a woman in STEM</span>
+            </li>
+            </ul>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- MEDIA: one card per platform.
+       LIVE INSTAGRAM FEED (optional): sign up free at behold.so, connect @cosmicclauds (Creator or Business account),
+       create a Widget feed, and paste its embed code where marked below. -->
+  <section class="social" id="media">
+    <div class="wrap">
+      <h2 class="section-title">Media</h2>
+      <p class="section-intro">Behind-the-scenes research, space facts and the occasional cosmic cocktail. Come say hi.</p>
+      <div class="s-rows">
+        <a class="s-row sc-ig" href="https://www.instagram.com/cosmicclauds/" target="_blank" rel="noopener">
+          <span class="s-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></span>
+          <strong>Instagram</strong>
+          <span class="s-handle">@cosmicclauds</span>
+          <span class="s-line">Science stories, talks and behind the scenes</span>
+          <span class="s-follow">Follow <span class="s-arrow">→</span></span>
+        </a>
+        <a class="s-row sc-li" href="https://www.linkedin.com/in/claudia-fava/" target="_blank" rel="noopener">
+          <span class="s-icon"><svg viewBox="0 0 24 24"><rect x="4" y="9" width="3.2" height="11" fill="currentColor"/><circle cx="5.6" cy="5.4" r="1.9" fill="currentColor"/><path d="M10 9h3v1.6c.6-1 1.8-1.9 3.6-1.9 3 0 3.6 2 3.6 4.5V20h-3.2v-6c0-1.4-.1-2.9-1.9-2.9s-2.1 1.3-2.1 2.8V20H10z" fill="currentColor"/></svg></span>
+          <strong>LinkedIn</strong>
+          <span class="s-handle">Claudia Fava</span>
+          <span class="s-line">Research and career updates</span>
+          <span class="s-follow">Follow <span class="s-arrow">→</span></span>
+        </a>
+        <a class="s-row sc-bs" href="https://bsky.app/profile/cosmicclaudia.bsky.social" target="_blank" rel="noopener">
+          <span class="s-icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg></span>
+          <strong>Bluesky</strong>
+          <span class="s-handle">@cosmicclaudia.bsky.social</span>
+          <span class="s-line">Astronomy chat with the community</span>
+          <span class="s-follow">Follow <span class="s-arrow">→</span></span>
+        </a>
+      </div>
+      <!-- PASTE LIVE INSTAGRAM FEED EMBED CODE HERE -->
+    </div>
+  </section>
+
+
+  <!-- PHOTO GALLERY: hover shows the caption, click opens a larger view.
+       Each caption is in the photo's data-caption="..." -->
+  <section class="alt gallery-section" id="outreach">
+    <div class="wrap">
+      <h2 class="section-title">Outreach</h2>
+      <p class="section-intro">I've visited high schools across Sydney, all the way from the Blue Mountains to the North Shore, hosted astronomy nights and spoken at public events.</p>
+      <div class="gallery-grid">
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="Giving my talk at Astronomy on Tap Sydney." src="images/collage-pub.jpg?v=4" alt="Claudia giving a talk in a bar">
+          <figcaption></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="With the wonderful Women in STEM panel." src="images/gallery-6.jpg?v=4" alt="Claudia taking a selfie with the Women in STEM panel">
+          <figcaption></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="Presenting at Macquarie University Open Day 2026." src="images/open-day.jpg?v=6" alt="Audience watching a live poll on a large screen during an Open Day talk">
+          <figcaption></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="Moderating a Women in STEM panel discussion at Macquarie University Open Day 2026." src="images/collage-panel.jpg?v=4" alt="Claudia moderating a Women in STEM panel discussion">
+          <figcaption></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="Presenting with astrophysicist Ángel López-Sánchez." src="images/gallery-5.jpg?v=4" alt="Claudia presenting in a lecture theatre">
+          <figcaption></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="First day of teaching with Vanessa Pirotta (aka @drvanessapirotta) at Macquarie University." src="images/gallery-2-crop.jpg?v=5" alt="Claudia and Vanessa Pirotta smiling in a selfie">
+          <figcaption></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="With my mentors." src="images/mentors.jpg?v=5" alt="Claudia smiling in a selfie with two mentors">
+          <figcaption></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="I mentor high school students, like Lily here, a future astronomer at Macquarie University!" src="images/mentoring.jpg?v=4" alt="Claudia smiling in a selfie with Lily, a high school student she mentors">
+          <figcaption></figcaption>
+        </figure>
+        <figure class="g-item">
+          <img tabindex="0" loading="lazy" data-caption="The inaugural Cosmic Q&amp;A panel discussion at Macquarie University, with astrophysicists Richard McDermid, Devika Kamath and Benjamin Pope." src="images/cosmic-qa.jpg?v=4" alt="Claudia on a panel with three astrophysicists in front of an audience">
+          <figcaption></figcaption>
+        </figure>
+      </div>
+      <p class="m-invite">Would you like me to visit your school or speak at your event? <a href="#contact">Get in touch <span>→</span></a></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap two-col">
+      <div>
+        <h2 class="section-title">Contact</h2>
+        <p class="section-intro">For collaborations, talks or media enquiries, I'd love to hear from you.</p>
+        <ul class="contact-list">
+          <li><span class="k">Email</span><a href="mailto:claudia.fava@mq.edu.au">claudia.fava@mq.edu.au</a></li>
+          <li><span class="k">Based at</span><span>School of Mathematical and Physical Sciences<br>Macquarie University, Sydney, Australia</span></li>
+          <li><span class="k">Instagram</span><a href="https://www.instagram.com/cosmicclauds/" target="_blank" rel="noopener">@cosmicclauds</a></li>
+          <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/claudia-fava/" target="_blank" rel="noopener">Claudia Fava</a></li>
+          <li><span class="k">Bluesky</span><a href="https://bsky.app/profile/cosmicclaudia.bsky.social" target="_blank" rel="noopener">@cosmicclaudia.bsky.social</a></li>
+          <li><span class="k">ORCID</span><a href="https://orcid.org/0009-0008-8289-6125" target="_blank" rel="noopener">0009-0008-8289-6125</a></li>
+        </ul>
+      </div>
+
+      <!--
+        This form uses Formspree (free) because GitHub Pages can't send email itself.
+        1. Sign up at formspree.io and create a form.
+        2. Replace YOUR_FORM_ID below with the ID it gives you.
+      -->
+      <form class="contact" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div>
+          <label for="topic">What's it about?</label>
+          <select id="topic" name="topic">
+            <option>Research collaboration</option>
+            <option>Speaking or event invitation</option>
+            <option>Media enquiry</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER (same on every page) -->
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Claudia Fava</span>
+      <div class="socials">
+        <a href="https://www.instagram.com/cosmicclauds/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/claudia-fava/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://bsky.app/profile/cosmicclaudia.bsky.social" target="_blank" rel="noopener">Bluesky</a>
+        <a href="https://orcid.org/0009-0008-8289-6125" target="_blank" rel="noopener">ORCID</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+  <!-- Photo viewer (opens when a photo is clicked) -->
+  <div class="viewer" id="viewer" hidden>
+    <figure>
+      <button class="viewer-close" aria-label="Close">&times;</button>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+  </div>
+  <script>
+  /* Gallery: fill hover captions, and open a larger view on click or Enter */
+  {
+    const grid = document.querySelector('.gallery-grid');
+    grid.querySelectorAll('.g-item').forEach(f => { f.querySelector('figcaption').textContent = f.querySelector('img').dataset.caption || ''; });
+    const v = document.getElementById('viewer');
+    const vImg = v.querySelector('img'), vCap = v.querySelector('figcaption');
+    let last = null;
+    const open = img => { last = img; vImg.src = img.src; vImg.alt = img.alt || ''; vCap.textContent = img.dataset.caption || ''; v.hidden = false; v.querySelector('.viewer-close').focus(); };
+    const close = () => { v.hidden = true; last && last.focus(); };
+    grid.addEventListener('click', e => { const f = e.target.closest('.g-item'); if (f) open(f.querySelector('img')); });
+    grid.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'IMG') open(e.target); });
+    v.addEventListener('click', e => { if (e.target === v || e.target.closest('.viewer-close')) close(); });
+    const ap = document.querySelector('.about-photo');
+    if (ap) { ap.addEventListener('click', () => open(ap.querySelector('img'))); ap.addEventListener('keydown', e => { if (e.key === 'Enter') open(ap.querySelector('img')); }); }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !v.hidden) close(); });
+  }
+  </script>
+  <script>
+  /* Molecules react to the mouse:
+     - the whole cloud shifts gently (nearer molecules move more)
+     - hovering near a molecule brightens it, turns it slightly, and shows an
+       example infrared spectrum with its main bands (illustrative, not data) */
+  {
+    const SPECTRA = {
+      acetylene: { name: 'Acetylene', f: 'C₂H₂', bands: [[3.0, 0.55, 0.06, '3.0'], [7.5, 0.35, 0.08, '7.5'], [13.7, 1.0, 0.07, '13.7']],
+                   note: 'Its sharp 13.7 µm band is one of the molecules I spot with JWST.' },
+      benzene:   { name: 'Benzene', f: 'C₆H₆', bands: [[3.3, 0.45, 0.06, '3.3'], [6.7, 0.25, 0.08, '6.7'], [14.85, 1.0, 0.06, '14.85']],
+                   note: 'The simplest aromatic ring, and the building block of PAHs.' },
+      pah:       { name: 'PAHs', f: 'e.g. pyrene, C₁₆H₁₀', mode: 'em', bands: [[3.3, 0.3, 0.05, '3.3'], [6.2, 0.6, 0.09, '6.2'], [7.7, 1.0, 0.25, '7.7'], [8.6, 0.4, 0.09, '8.6'], [11.2, 0.75, 0.1, '11.2'], [12.7, 0.4, 0.12, '12.7']],
+                   note: 'Flat, honeycomb-like carbon molecules that glow in the infrared when ultraviolet light heats them.' },
+      water:     { name: 'Water', f: 'H₂O', bands: [[2.7, 0.7, 0.12, '2.7'], [6.27, 1.0, 0.18, '6.3']],
+                   note: 'Its bending band near 6.3 µm is a classic infrared signature.' },
+      co:        { name: 'Carbon monoxide', f: 'CO', bands: [[2.35, 0.25, 0.05, '2.35'], [4.67, 1.0, 0.09, '4.67']],
+                   note: 'Second most common molecule in space after H₂.' },
+      methane:   { name: 'Methane', f: 'CH₄', bands: [[3.31, 0.8, 0.07, '3.3'], [7.66, 1.0, 0.09, '7.7']],
+                   note: 'A simple hydrocarbon with strong C–H bands.' },
+      hcn:       { name: 'Hydrogen cyanide', f: 'HCN', bands: [[3.0, 0.5, 0.06, '3.0'], [7.1, 0.3, 0.07, '7.1'], [14.0, 1.0, 0.07, '14.0']],
+                   note: 'Often found alongside acetylene around carbon-rich stars.' }
+    };
+    const card = document.getElementById('spec-card');
+    const plot = card.querySelector('.spec-plot');
+    const X0 = 2, X1 = 16, L = 14, R = 292;
+    const xp = w => L + (w - X0) / (X1 - X0) * (R - L);
+    // one spectrum per molecule: absorption dips for the gas molecules, emission peaks for PAHs
+    const TOP = 34, BOT = 128, AX = 140;
+    const profile = (s, w) => { let a = 0; s.bands.forEach(([c, h, sig]) => { a += h * Math.exp(-((w - c) ** 2) / (2 * sig * sig)); }); return Math.min(a, 1); };
+    const draw = key => {
+      const s = SPECTRA[key], em = s.mode === 'em';
+      card.querySelector('.spec-head strong').textContent = s.name;
+      card.querySelector('.spec-head span').textContent = s.f;
+      card.querySelector('.spec-note').textContent = s.note;
+      card.querySelector('.spec-tag').textContent = 'Illustrative spectrum · band centres in µm';
+      const k = card.querySelector('.spec-key span');
+      k.className = em ? 'k-em' : 'k-ab'; k.textContent = em ? 'Emission' : 'Absorption';
+      const y0 = em ? BOT : TOP, amp = em ? -(BOT - TOP) : (BOT - TOP);
+      let d = '';
+      for (let i = 0; i <= 320; i++) { const w = X0 + (X1 - X0) * i / 320;
+        d += (i ? 'L' : 'M') + xp(w).toFixed(1) + ' ' + (y0 + amp * profile(s, w)).toFixed(1); }
+      const ticks = [2, 4, 6, 8, 10, 12, 14, 16].map(w => `<line x1="${xp(w)}" y1="${AX}" x2="${xp(w)}" y2="${AX + 4}"/><text x="${xp(w)}" y="${AX + 14}">${w}</text>`).join('');
+      // labels sit above the peaks (emission) or above the continuum (absorption), never near the axis
+      const labels = s.bands.map(([c, h, , lab]) => `<text class="bl" x="${xp(c)}" y="${em ? BOT - h * (BOT - TOP) - 5 : TOP - 6}">${lab}</text>`).join('');
+      plot.innerHTML = `<path class="sp ${em ? 'em' : 'ab'}" d="${d}"/>${labels}` +
+        `<line class="ax" x1="${L}" y1="${AX}" x2="${R}" y2="${AX}"/><g class="tk">${ticks}</g>` +
+        `<text class="xl" x="${(L + R) / 2}" y="${AX + 28}">wavelength (µm)</text>`;
+    };
+
+    const hero = document.querySelector('.home-hero');
+    const mols = [...document.querySelectorAll('.mol')];
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const fine = window.matchMedia('(pointer: fine)').matches;
+    const st = mols.map(m => ({ m, key: m.dataset.mol, d: parseFloat(getComputedStyle(m).getPropertyValue('--depth')) || 1,
+                               base: parseFloat(getComputedStyle(m).opacity) || 0.2, r: 0, o: 0 }));
+    let px = 0, py = 0, tpx = 0, tpy = 0, raf = null, active = null;
+    const nearest = (x, y, reach) => {
+      let best = null, bd = reach;
+      st.forEach(s => { const b = s.m.getBoundingClientRect(); if (b.width === 0) return;
+        const dd = Math.hypot(b.left + b.width / 2 - x, b.top + b.height / 2 - y) - Math.max(b.width, b.height) / 3;
+        if (dd < bd) { bd = dd; best = s; } });
+      return best;
+    };
+    const showFor = (s, x, y) => {
+      if (!s) { card.hidden = true; active = null; return; }
+      if (active !== s) { draw(s.key); active = s; }
+      card.hidden = false;
+      const hr = hero.getBoundingClientRect(), cw = card.offsetWidth, ch = card.offsetHeight;
+      let left = x - hr.left + 24, top = y - hr.top - ch / 2;
+      if (left + cw > hr.width - 12) left = x - hr.left - cw - 24;
+      top = Math.max(110, Math.min(top, hr.height - ch - 12));
+      card.style.left = left + 'px'; card.style.top = top + 'px';
+    };
+    const step = () => {
+      px += (tpx - px) * 0.06; py += (tpy - py) * 0.06;
+      let moving = Math.abs(tpx - px) > 0.1 || Math.abs(tpy - py) > 0.1;
+      st.forEach(s => {
+        const on = s === active, tr = on ? 18 : 0, to = on ? 0.65 : 0;
+        s.r += (tr - s.r) * 0.12; s.o += (to - s.o) * 0.12;
+        if (Math.abs(tr - s.r) > 0.1 || Math.abs(to - s.o) > 0.005) moving = true;
+        s.m.style.translate = (px * s.d).toFixed(1) + 'px ' + (py * s.d).toFixed(1) + 'px';
+        s.m.style.rotate = s.r.toFixed(1) + 'deg';
+        s.m.style.opacity = Math.min(0.95, s.base + s.o).toFixed(3);
+        s.m.classList.toggle('lit', on);
+      });
+      raf = moving ? requestAnimationFrame(step) : null;
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(step); };
+    if (hero && mols.length) {
+      hero.addEventListener('pointermove', e => {
+        if (e.pointerType !== 'mouse') return;
+        const r = hero.getBoundingClientRect();
+        if (!still) { tpx = ((e.clientX - r.left) / r.width - 0.5) * -40; tpy = ((e.clientY - r.top) / r.height - 0.5) * -40; }
+        showFor(nearest(e.clientX, e.clientY, 40), e.clientX, e.clientY);
+        kick();
+      });
+      hero.addEventListener('pointerleave', () => { tpx = tpy = 0; showFor(null); kick(); });
+      // touch: tap a molecule to see its spectrum, tap elsewhere to hide
+      hero.addEventListener('click', e => {
+        if (fine) return;
+        const s = nearest(e.clientX, e.clientY, 50);
+        showFor(s && s !== active ? s : null, e.clientX, e.clientY); kick();
+      });
+    }
+  }
+  </script>
+  <script>
+  /* Talks: show the six most recent, with a button for the rest */
+  {
+    const items = [...document.querySelectorAll('.talk-list li')], btn = document.querySelector('.talks-more'), N = 6;
+    if (btn && items.length > N) {
+      items.slice(N).forEach(li => li.hidden = true); btn.hidden = false;
+      btn.addEventListener('click', () => { items.forEach(li => li.hidden = false); btn.hidden = true; });
+    }
+  }
+  </script>
+</body>
+</html>
